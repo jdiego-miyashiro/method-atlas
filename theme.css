@@ -1,0 +1,46 @@
+:root {
+  color-scheme: dark;
+  --paper: #0b1218; --ink: #eef0ea; --dim: #afbec4; --line: #36444e;
+  --aqua: #f4c28a; --deep: #15212b;
+}
+body {background: radial-gradient(ellipse at 70% 0,#16232b 0,transparent 800px),var(--paper)}
+header {background:#0a1118}
+.brandmark {background:#2d2824;color:#ffc987;border:1px solid #70563c}
+.skip:focus, input, select, option {background:#16222b;color:var(--ink)}
+nav a[aria-current=page] {color:#ffcf97;border-color:#deb27b}
+#featured-paper {background:#111c24;border-color:#41505a;box-shadow:0 14px 40px #0003}
+#featured-paper .lead {background:transparent;align-items:start}
+#featured-paper h1 {font-size:clamp(1.45rem,2.15vw,2.1rem);line-height:1.17;letter-spacing:-.023em;text-wrap:pretty}
+.feature-top {border-color:var(--line)}
+#leadmeta,#card-topic {color:#edc69a}
+.card-label,#card-abstract h2 {font:600 .86rem/1.4 var(--sans);color:#f5c999;margin:14px 0 3px}
+#leadsub,#card-contribution p,#card-abstract p {font:1rem/1.56 var(--sans);color:#e2e8e9;margin:0;max-width:68ch}
+#card-abstract {border-color:#697983;margin:13px 0;padding:0 0 0 11px}
+#card-abstract h2 {color:#c1d0d4;margin:0 0 2px}
+#card-abstract p {font-size:.93rem;color:#cbd6da}
+#full-abstract {border-block:1px solid var(--line);padding:9px 0;margin:14px 0}
+#full-abstract summary {cursor:pointer;color:#fad2a2;font-size:.95rem;font-weight:600}
+#full-abstract p {line-height:1.63;max-width:70ch;overflow-wrap:anywhere}
+#full-abstract a {font-size:.87rem}
+.primarybtn,.day-strip button[aria-pressed=true] {background:#f3c48e;color:#211b16;border-color:#f3c48e}
+.feature-links a,.evidence-guide {color:#f2c998}
+.paper-pager button {border-color:#6b777f}
+.paper-pager button:hover,.paper-pager button:focus-visible {background:#34414a}
+#card-notes {background:#17232b;border-top:1px solid #65543f;color:var(--ink)}
+#card-notes h2 {color:#f2c998}
+#featured-paper #leadfig {background:#121d25;border:1px solid var(--line);border-radius:7px;align-self:start}
+#leadfig figcaption,#leadfig .figure-guide {background:#1d2933;color:#d7e2e4;border-color:#3d4a54}
+#leadfig figcaption button {color:#ffcf97}
+.daily-digest h1 {font-size:clamp(1.7rem,3vw,2.55rem)}
+.daily-digest h2 {font-size:clamp(1.38rem,2vw,1.8rem)}
+.daily-digest p {color:#d9e1e3}
+.row:hover {background:#ffffff04}
+.readerbar {background:#15212a}
+dialog {border-color:#56646b}
+:where(summary,button,a):focus-visible {outline:2px solid #ffd298;outline-offset:3px}
+.archived-report {background:var(--paper)!important;color:var(--ink)!important}
+.archived-report :is(main,article,section,div,p,table,td,th,aside,blockquote,figure){background-color:transparent!important;color:var(--ink)!important;border-color:var(--line)!important}
+.archived-report :is(h1,h2,h3,h4,strong,b){color:var(--ink)!important}
+.archived-report :is(small,figcaption){color:var(--dim)!important}
+.archived-report a{color:var(--aqua)!important}
+@media(max-width:760px){#featured-paper h1{font-size:1.5rem}#leadsub,#card-contribution p{font-size:.97rem}}
